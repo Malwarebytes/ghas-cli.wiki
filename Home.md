@@ -42,6 +42,12 @@ ghas-cli issues create -n "About Security code scanning" -r Security-GHAS-POC-te
 # GHAS deployment on many repositories
 
 1. Gather the list of repositories, and write the name one per line to a file.
+
+```sh
+ghas-cli repositories list -o Malwarebytes -t ghp_xxx -s all -a False -d False -l "" -b "" -r "" -f json > repos.json
+# Keep the repositories you want.
+```
+
 2. Enable the features you want:
 
 ```sh

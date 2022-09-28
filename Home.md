@@ -57,6 +57,7 @@ ghas-cli mass deploy --actions_enable True --secretscanner True --pushprotection
 `output.csv` will then contain the result, e.g for only enabling Actions and CodeQL, the output looks like this:
 
 ```csv
+# Organization, repo_name, Actions Enabled?, SS enabled?, PushProtection Enabled?, Dependabot Enabled?, CodeQL enabled?, Issue SS created?, Issue PP created?, Issue Dependabot created?, Issue CodeQL created?
 Malwarebytes,Security-GHAS-POC-zombie-mblinux,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-zombie-mblinux/issues/7
 Malwarebytes,Security-GHAS-POC-nebula-retina,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-nebula-retina/issues/11
 Malwarebytes,Security-GHAS-POC-idms-holocron,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-idms-holocron/issues/42

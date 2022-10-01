@@ -24,9 +24,10 @@ ghas-cli repositories enable_ss_protection -o Malwarebytes -t ghp_xxx -r Securit
 ghas-cli issues create -n "About Secret Push Protection" -r Security-GHAS-POC-test-api -o Malwarebytes -t ghp_xxx ./templates/secret_scanner_push_protection.md
 ```
 
-4. Deploy Dependabot and create an informative issue:
+4. Deploy Dependabot+Dependency Reviewer and create an informative issue:
 
 ```sh
+ghas-cli repositories create_dep_enforcement_pr -o Malwarebytes -t ghp_xxx -r Security-GHAS-POC-test-api
 ghas-cli repositories enable_dependabot -o Malwarebytes -t ghp_xxx -r Security-GHAS-POC-test-api
 ghas-cli issues create -n "About Dependabot" -r Security-GHAS-POC-test-api -o Malwarebytes -t ghp_xxx ./templates/dependabot.md
 ```

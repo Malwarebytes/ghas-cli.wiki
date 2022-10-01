@@ -51,19 +51,19 @@ ghas-cli repositories list -o Malwarebytes -t ghp_xxx -s all -a False -d False -
 2. Enable the features you want:
 
 ```sh
-ghas-cli mass deploy --actions_enable True --secretscanner True --pushprotection True --dependabot True --codeql True -t ghp_xxx -o Malwarebytes input.txt output.csv
+ghas-cli mass deploy --actions_enable True --secretscanner True --pushprotection True --dependabot True --codeql True --reviewer True -t ghp_xxx -o Malwarebytes input.txt output.csv
 ```
 
 `output.csv` will then contain the result, e.g for only enabling Actions and CodeQL, the output looks like this:
 
 ```csv
-# Organization, repo_name, Actions Enabled?, SS enabled?, PushProtection Enabled?, Dependabot Enabled?, CodeQL enabled?, Issue SS created?, Issue PP created?, Issue Dependabot created?, Issue CodeQL created?
-Malwarebytes,Security-GHAS-POC-zombie-mblinux,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-zombie-mblinux/issues/7
-Malwarebytes,Security-GHAS-POC-nebula-retina,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-nebula-retina/issues/11
-Malwarebytes,Security-GHAS-POC-idms-holocron,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-idms-holocron/issues/42
-Malwarebytes,Security-GHAS-POC-cosmos-dahls,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-cosmos-dahls/issues/32
-Malwarebytes,Security-GHAS-POC-cosmos-mother,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-cosmos-mother/issues/27
-Malwarebytes,Security-GHAS-POC-ios-PrivacyApp,True,None, None, None, True, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-ios-PrivacyApp/issues/10
-Malwarebytes,Security-GHAS-POC-android-Hapocrates,True,None, None, None, True, None, None, None, False
-Malwarebytes,Security-GHAS-POC-MBTS,True,None, None, None, False, None, None, None, None
+# Organization, repo_name, Actions Enabled?, SS enabled?, PushProtection Enabled?, Dependabot Enabled?, CodeQL enabled?, Dep Reviewer Enabled?m Issue SS created?, Issue PP created?, Issue Dependabot created?, Issue CodeQL created?
+Malwarebytes,Security-GHAS-POC-zombie-mblinux,True,None, None, None, True, None, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-zombie-mblinux/issues/7
+Malwarebytes,Security-GHAS-POC-nebula-retina,True,None, None, None, True, None, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-nebula-retina/issues/11
+Malwarebytes,Security-GHAS-POC-idms-holocron,True,None, None, None, True, None, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-idms-holocron/issues/42
+Malwarebytes,Security-GHAS-POC-cosmos-dahls,True,None, None, None, True, None, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-cosmos-dahls/issues/32
+Malwarebytes,Security-GHAS-POC-cosmos-mother,True,None, None, None, True, None, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-cosmos-mother/issues/27
+Malwarebytes,Security-GHAS-POC-ios-PrivacyApp,True,None, None, None, True, None, None, None, None, https://github.com/Malwarebytes/Security-GHAS-POC-ios-PrivacyApp/issues/10
+Malwarebytes,Security-GHAS-POC-android-Hapocrates,True,None, None, None, True, None, None, None, False, None
+Malwarebytes,Security-GHAS-POC-MBTS,True,None, None, None, False, None, None, None, None, None
 ```

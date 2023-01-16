@@ -21,3 +21,5 @@ ghas-cli roles assign -n my_team -p Developer -r my_repo -o Malwarebytes -t ghp_
 ```sh
 ghas-cli mass set_developer_role -o Malwarebytes -t ghp_redacted last_run.csv output.csv
 ```
+
+This command can be used to assign another custom role through `-p my_custom_role` (by default, `-p Developer`).

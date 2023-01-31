@@ -25,3 +25,9 @@ ghas-cli mass issue_upcoming_archive -t ghp_redacted -o Malwarebytes -u 2023-01-
 ```sh
 ghas-cli mass archive -t ghp_redacted -o Malwarebytes archivable_repositories.txt
 ```
+
+5. If needed, unarchive the repositories:
+
+```sh
+ghas-cli mass unarchive -t ghp_redacted -o Malwarebytes repos_to_unarchive.txt
+```

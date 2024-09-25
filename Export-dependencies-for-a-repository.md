@@ -6,7 +6,7 @@ Note: this is also useful if one need to export a list of all dependencies from 
   a) Either for one repository:
 
 ```
-ghas-cli dependabot get_dependencies -o org_name -t ghp_token -r repo_name
+ghas-cli dependabot get_dependencies -f format -o org_name -t ghp_token -r repo_name
 ```
 
   b) Or for an entire organization:
